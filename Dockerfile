@@ -1,6 +1,5 @@
 # 1. 사용할 자바 버전 이미지 (JDK 17 기준)
-FROM openjdk:17-jdk-slim
-
+FROM eclipse-temurin:17-jdk-jammy
 # 2. JAR 파일이 복사될 위치 설정
 WORKDIR /app
 
